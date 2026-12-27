@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+.kotlin/
+build/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+
+# Local configuration
+local.properties
+
+# Native build
+.cxx/
+.externalNativeBuild/
+
+# Build output
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
